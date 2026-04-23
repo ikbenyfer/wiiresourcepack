@@ -1,0 +1,2 @@
+# wiiresourcepack
+THE wii resoucepack
